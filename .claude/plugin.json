@@ -1,0 +1,15 @@
+{
+  "name": "tmux-agent",
+  "description": "an agent to help Claude Code use tmux to enhance its UI capabilities",
+  "version": "0.1.0",
+  "source": "./tmux-agent",
+  "author": {
+  "name": "Yann Armand",
+  "email": "yarma@microsoft.com"
+  },  
+  "homepage": "https://github.com/yarmand/tmux-agent",
+  "repository": "https://github.com/yarmand/tmux-agent",
+  "license": "MIT",
+  "keywords": ["skills", "tmux", "ui", "agent"],
+  "categories": ["tools", "productivity"]
+}
